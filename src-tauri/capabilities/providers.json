@@ -1,0 +1,35 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "providers-telemetry",
+  "description": "Allow provider webviews to report playback telemetry to the desktop backend",
+  "webviews": [
+    "provider-spotify",
+    "provider-youtube",
+    "provider-youtube-music",
+    "provider-apple-music",
+    "provider-amazon-music",
+    "provider-tidal",
+    "provider-deezer",
+    "provider-qobuz",
+    "provider-soundcloud"
+  ],
+  "remote": {
+    "urls": [
+      "https://open.spotify.com/*",
+      "https://www.youtube.com/*",
+      "https://music.youtube.com/*",
+      "https://music.apple.com/*",
+      "https://music.amazon.com/*",
+      "https://music.amazon.com.br/*",
+      "https://tidal.com/*",
+      "https://listen.tidal.com/*",
+      "https://www.deezer.com/*",
+      "https://www.qobuz.com/*",
+      "https://play.qobuz.com/*",
+      "https://soundcloud.com/*"
+    ]
+  },
+  "permissions": [
+    "core:default"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@music-visualizer/desktop",
+  "version": "1.0.0",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "check:providers": "node scripts/check-providers.mjs",
+    "test:actions": "node --test scripts/tests/actions.unit.test.mjs",
+    "test:sources": "npm run test:sources:unit && npm run test:sources:api && npm run test:sources:live",
+    "test:sources:unit": "node --test --test-concurrency=1 scripts/tests/sources.unit.test.mjs",
+    "test:sources:api": "cargo test --manifest-path src-tauri/Cargo.toml --lib -- every_source older_messages ads_reach ad_time",
+    "test:sources:live": "node --test scripts/tests/sources.live.test.mjs",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-process": "^2.4.0",
+    "@tauri-apps/plugin-updater": "^2.14.1",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.11"
+  }
+}

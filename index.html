@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR" style="background:#07080d;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Visualizer</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body style="margin:0;background:#07080d;color:#f4f6fb;">
+    <div id="scene-root"></div>
+    <div id="ui-overlay">
+      <div
+        id="boot-loading"
+        style="position:fixed;inset:0;background:#07080d;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:rgba(244,246,251,0.75);font-family:'Segoe UI',sans-serif;font-size:13px;z-index:9999;"
+      >
+        <div
+          style="width:28px;height:28px;border-radius:50%;border:2.5px solid rgba(255,255,255,0.14);border-top-color:#7c5cff;animation:boot-spin 0.8s linear infinite;"
+        ></div>
+        <span>Carregando...</span>
+      </div>
+      <style>
+        @keyframes boot-spin {
+          to { transform: rotate(360deg); }
+        }
+      </style>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "id": "onda-audio-hud",
+  "name": "Audio HUD & Minimal Pulse",
+  "version": "1.0.0",
+  "author": "Onda Team",
+  "description": "Opens the Audio HUD in its own window, visible on top of every screen (including the player), and adds the Minimal Pulse scene to Immersive Mode.",
+  "entry": "index.js",
+  "permissions": [
+    "playback",
+    "audio",
+    "ui",
+    "scenes",
+    "storage"
+  ]
+}
